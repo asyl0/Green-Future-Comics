@@ -1,0 +1,58 @@
+[
+  {
+    "id": "comic1",
+    "title_en": "Global Goals",
+    "title_kk": "Жаһандық Мақсаттар",
+    "cover": "assets/comics/comic1/global_goals_01.png",
+    "pages": [
+      "assets/comics/comic1/global_goals_01.png",
+      "assets/comics/comic1/global_goals_02.png",
+      "assets/comics/comic1/global_goals_03.png",
+      "assets/comics/comic1/global_goals_04.png",
+      "assets/comics/comic1/global_goals_05.png",
+      "assets/comics/comic1/global_goals_06.png",
+      "assets/comics/comic1/global_goals_07.png",
+      "assets/comics/comic1/global_goals_08.png",
+      "assets/comics/comic1/global_goals_09.png",
+      "assets/comics/comic1/global_goals_10.png",
+      "assets/comics/comic1/global_goals_11.png",
+      "assets/comics/comic1/global_goals_12.png",
+      "assets/comics/comic1/global_goals_13.png",
+      "assets/comics/comic1/global_goals_14.png",
+      "assets/comics/comic1/global_goals_15.png",
+      "assets/comics/comic1/global_goals_16.png",
+      "assets/comics/comic1/global_goals_17.png",
+      "assets/comics/comic1/global_goals_18.png",
+      "assets/comics/comic1/global_goals_19.png",
+      "assets/comics/comic1/global_goals_20.png"
+    ]
+  },
+  {
+    "id": "comic2",
+    "title_en": "Printable Poster",
+    "title_kk": "Басып шығарылатын плакат",
+    "cover": "assets/comics/comic2/printable_1.png",
+    "pages": [
+      "assets/comics/comic2/printable_1.png",
+      "assets/comics/comic2/printable_2.png",
+      "assets/comics/comic2/printable_3.png",
+      "assets/comics/comic2/printable_4.png",
+      "assets/comics/comic2/printable_5.png",
+      "assets/comics/comic2/printable_6.png",
+      "assets/comics/comic2/printable_7.png",
+      "assets/comics/comic2/printable_8.png"
+    ]
+  },
+  {
+    "id": "comic3",
+    "title_en": "Toronto Comic",
+    "title_kk": "Торонто комиксі",
+    "cover": "assets/comics/comic3/toronto_comic_1.png",
+    "pages": [
+      "assets/comics/comic3/toronto_comic_1.png",
+      "assets/comics/comic3/toronto_comic_2.png",
+      "assets/comics/comic3/toronto_comic_3.png"
+    ]
+  }
+]
+
